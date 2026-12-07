@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f7">
+  <meta name="description" content="Breno Bezerra de Souza's mechanical engineering portfolio. A dual-camera experiment for measuring how water moves through a nonwoven strip and how the strip deforms.">
+  <title>Bending and crimping of wet nonwovens | Breno Souza</title>
+  <link rel="stylesheet" href="./portfolio.css">
+</head>
+<body>
+  <a class="skip" href="#project">Skip to project</a>
+  <header class="page mast"><a class="signature" href="./">Breno Souza</a><nav aria-label="Portfolio"><a href="./about.html">About</a><a href="./experience.html">Experience</a><a href="./projects.html" aria-current="page">Projects</a><a href="./publications.html">Publications</a></nav></header>
+  <main id="project">
+    <section class="page hero" aria-labelledby="project-title">
+      <div class="intro">
+        <p class="eyebrow"><a href="./projects.html">Projects</a> / Experimental mechanics</p>
+        <h1 id="project-title">How a wet strip <em>curls.</em></h1>
+        <p class="lead">I designed and built a two-camera test rig to study how water travels through a nonwoven strip and how the strip bends and twists as it dries.</p>
+        <a class="cta" href="https://gfm.aps.org/meetings/dfd-2026/6afe44d8a7f805354fc2fd8f"><span class="play" aria-hidden="true"></span> Watch the APS experiment</a>
+        <p class="affiliation">Breno Bezerra de Souza<br>Mechanical Engineering PhD Candidate · University of Illinois Chicago</p>
+      </div>
+      <figure class="rig">
+        <div class="rig-photo"><img src="./images/lab-apparatus.jpg" alt="Two cameras and backlights positioned around a suspended strip and a water reservoir on the optical table."></div>
+        <figcaption><span>Experimental apparatus</span><span>UIC · Chicago</span></figcaption>
+      </figure>
+    </section>
+    <section class="band" id="experiment" aria-labelledby="setup-title">
+      <div class="page setup split">
+        <figure class="design">
+          <a href="./images/apparatus-schematic.png" aria-label="Open the full-size apparatus design drawing"><img loading="lazy" src="./images/apparatus-schematic.png" alt="Perspective drawing of the test rig showing the two viewing axes, sample support and central water reservoir."></a>
+          <figcaption>My design drawing of the two-camera rig. <a href="./images/apparatus-schematic.png">View full size</a></figcaption>
+        </figure>
+        <div class="bodycopy">
+          <p class="eyebrow">Experimental design</p>
+          <h2 id="setup-title">Two views of the same strip</h2>
+          <p>My earlier research tracked how fibers swell when they take up water. That raised a second question. As a strip releases water, how does its shape change?</p>
+          <p>I developed the concept, prototyped several setups, and built a rig with adjustable reservoir withdrawal speed. Lowering the reservoir lets the cameras follow the suspended strip. One camera faces its broad surface. The other looks along its edge.</p>
+          <p>I ran the tests, collected the synchronized recordings, and wrote the MATLAB code to extract measurements and compare them with the theory.</p>
+        </div>
+      </div>
+    </section>
+    <section class="page observations" id="findings" aria-labelledby="findings-title">
+      <p class="eyebrow">Measurement and validation</p>
+      <h2 id="findings-title">What the cameras reveal</h2>
+      <figure class="views">
+        <img loading="lazy" src="./images/dual-view.png" alt="Paired experimental frame showing the broad front face of the suspended strip on the left and its thin side profile on the right.">
+        <figcaption>Paired front and side images from my pre-defense experiment.</figcaption>
+      </figure>
+      <div class="findings">
+        <article><h3>Tracking the water front</h3><p>I tracked the wetting front as it rose through the strip. I completed the comparison between the measured front position over time and our theoretical prediction.</p></article>
+        <article><h3>Measuring the curl</h3><p>The side view captures the strip bending, twisting, and curling out of plane. I’m comparing its measured shape with the theoretical curve. This part of the validation is still in progress.</p></article>
+      </div>
+    </section>
+    <section class="credits">
+      <div class="page credit-grid">
+        <div><p class="eyebrow">Research record</p><h2>APS Division of Fluid Dynamics</h2><p>November 2026</p></div>
+        <div><p>My advisor, Alexander L. Yarin, led the theory for both views. I reviewed the derivations with him and helped resolve inconsistencies. I prepared the slides and presented the project at APS. Henry Knoepke, the undergraduate intern I mentored, also presented it on my behalf.</p>
+          <p>The Gallery of Fluid Motion video credits Henry Knoepke, Breno Bezerra de Souza, Behnam Pourdeyhimi, and Alexander L. Yarin. We plan to submit the study for journal publication.</p>
+          <a href="https://doi.org/10.1103/APS.DFD.2026.GFM.V4433693">Bending and Crimping of Wet Nonwovens · APS Gallery</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="page"><a href="./">Breno Bezerra de Souza · Portfolio</a><div class="footer-contact"><a href="mailto:bbeze3@gmail.com">bbeze3@gmail.com</a><a href="https://www.linkedin.com/in/breno-souza-0a2ba36b/">Connect on LinkedIn</a></div></footer>
+</body>
+</html>
