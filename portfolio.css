@@ -107,11 +107,11 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;pa
 /* Overview and detail pages */
 .mast [aria-current="page"] { color: var(--teal); text-decoration: underline; text-underline-offset: .4em; }
 .gateway-hero {
-  grid-template-columns: minmax(0, 1.45fr) minmax(220px, .75fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(240px, .85fr);
   gap: clamp(2rem, 7vw, 7rem); padding-block: clamp(2.75rem, 5.4vw, 5rem);
 }
 .gateway-hero .profile-copy .personal-lead { max-width: 52ch; }
-.gateway-hero .profile-portrait { max-width: 360px; justify-self: end; }
+.gateway-hero .profile-portrait { width: 100%; max-width: 460px; justify-self: end; }
 .gateway-band, .story-band { background: #eaf0ee; border-block: 1px solid var(--line); }
 .gateway-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-block: clamp(2rem, 4vw, 3.4rem); gap: 2rem; }
 .gateway-list h2 { font-size: clamp(1.9rem, 3vw, 2.6rem); }
@@ -162,7 +162,7 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;pa
 .bibliography .authors + p { max-width: 70ch; margin: .6rem 0 0; }
 @media (max-width: 800px) {
   .gateway-hero { grid-template-columns: 1fr; }
-  .gateway-hero .profile-portrait { max-width: 310px; justify-self: start; }
+  .gateway-hero .profile-portrait { justify-self: start; }
   .gateway-list { grid-template-columns: 1fr; gap: 0; }
   .gateway-list section + section { border-top: 1px solid #bececa; padding-top: 1.15rem; margin-top: 1.15rem; }
   .gateway-list p { max-width: 54ch; }
@@ -177,3 +177,20 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;pa
 
 footer.page { flex-wrap: wrap; }
 .footer-contact { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; }
+
+.mandacaru-thumbnail, .experience-photo { max-width: 19rem; margin-top: 1rem; }
+.mandacaru-thumbnail img, .experience-photo img { border-radius: .25rem; }
+.story > .soccer-story {
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(2rem, 4vw, 4rem);
+}
+.soccer-photos { display: grid; grid-template-columns: 1.125fr 1fr; gap: .85rem; }
+.soccer-photos img { border-radius: .25rem; }
+@media (max-width: 800px) {
+  .story .mandacaru-thumbnail, .story .experience-photo { grid-row: 3; margin-top: .35rem; }
+  .story > .soccer-story { grid-template-columns: 1fr; gap: 1.25rem; }
+}
+@media (max-width: 520px) {
+  .soccer-photos { grid-template-columns: 1fr; gap: 1.15rem; }
+}

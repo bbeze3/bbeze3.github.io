@@ -1,0 +1,69 @@
+.mandacaru .page {
+  max-width: 1080px;
+}
+
+.mandacaru img {
+  display: block;
+  border-radius: .25rem;
+}
+
+.mandacaru-hero, .captaincy-grid, .flight-row, .propulsion {
+  display: grid;
+  grid-template-columns: 1fr 1.12fr;
+  align-items: center;
+  gap: clamp(1.75rem, 5vw, 4rem);
+}
+
+.mandacaru-hero { padding-block: clamp(2.4rem, 6vw, 5rem); }
+.mandacaru-hero h1 { max-width: none; font-size: clamp(2.25rem, 5vw, 4rem); line-height: 1.06; }
+.mandacaru .experience, .propulsion { padding-block: clamp(2.25rem, 5vw, 4rem); }
+.captaincy-grid { grid-template-columns: 1.14fr 1fr; align-items: start; }
+.flight-row {
+  grid-template-columns: 1fr 1.14fr;
+  margin-top: clamp(1.65rem, 4vw, 3rem);
+  padding-top: clamp(1.65rem, 4vw, 3rem);
+  border-top: 1px solid var(--line);
+}
+
+.film-link { display: block; position: relative; }
+.film-label, .flight-link { display: inline-flex; align-items: center; gap: .55rem; }
+.film-label {
+  position: absolute;
+  bottom: .875rem;
+  left: .875rem;
+  padding: .45rem .75rem;
+  background: #10292cf5;
+  color: white;
+  border-radius: .2rem;
+  font-size: .9rem;
+  font-weight: 650;
+}
+.film-link:hover .film-label, .film-link:focus-visible .film-label { background: var(--teal); }
+.flight-link { display: flex; width: fit-content; margin-top: .55rem; font-weight: 600; }
+.duration { font-size: .83em; font-weight: 500; font-variant-numeric: tabular-nums; }
+.mandacaru .sources { font-size: .9rem; }
+
+.propulsion { grid-template-columns: .8fr 1.2fr; }
+.propulsion h2, .keepsake h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); }
+.propulsion .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: .85rem; }
+.gallery img { height: clamp(7.4rem, 14vw, 10rem); object-fit: cover; }
+.keepsake { border-block: 1px solid var(--line); }
+.keepsake-inner {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.4rem, 4vw, 3.25rem);
+  padding-block: clamp(1.9rem, 4vw, 3.15rem);
+}
+.keepsake img { width: clamp(9rem, 17vw, 13rem); height: auto; flex: none; }
+.keepsake p { max-width: 35ch; margin: .8rem 0 0; }
+
+@media (max-width: 760px) {
+  .mandacaru-hero, .captaincy-grid, .flight-row, .propulsion { grid-template-columns: 1fr; gap: 1.4rem; }
+  .competition-results { grid-row: 1; }
+  .gallery img { height: clamp(6.6rem, 27vw, 11.25rem); }
+}
+@media (max-width: 470px) {
+  .film-label { left: .65rem; bottom: .65rem; }
+  .keepsake-inner { gap: 1rem; }
+  .keepsake img { width: 34%; }
+}
