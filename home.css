@@ -1,0 +1,169 @@
+/* Homepage navigation and Mandacaru cover */
+.mast {
+  min-height: clamp(3rem, 6.9vh, 3.6rem);
+  padding: 0;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 0;
+}
+.mast nav { align-items: center; justify-content: center; gap: clamp(1.6rem, 3.3vw, 3.1rem); }
+.mast nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.airfield {
+  width: min(90%, 1200px, max(985px, 150vh));
+  padding-bottom: clamp(1.8rem, 4.5vh, 3rem);
+}
+.panorama {
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  overflow: hidden;
+  background: #122d30;
+  border-radius: 4px;
+}
+.panorama img { aspect-ratio: 2.435; object-fit: cover; object-position: center 68.6%; }
+.panorama::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(103deg, rgba(8,29,34,.85), rgba(7,29,33,.67) 41%, transparent 71%);
+  mask-image: linear-gradient(to bottom, black 37%, rgba(0,0,0,.82) 45%, transparent 74%);
+}
+.identity { position: absolute; z-index: 1; top: 10.5%; left: 4.75%; color: white; }
+.identity .eyebrow {
+  font-size: clamp(.72rem, 1.14cqw, .86rem);
+  margin-bottom: .55rem;
+  letter-spacing: .117em;
+  color: #f0fffb;
+}
+.identity h1 {
+  max-width: none;
+  font-size: 8.55cqw;
+  line-height: 1.01;
+  letter-spacing: -.052em;
+  text-shadow: 0 1px 16px #0c292f38;
+}
+.identity h1 em { color: #78cfb3; }
+.airfield figcaption {
+  font-size: clamp(.84rem, 1.04vw, .9rem);
+  line-height: 1.38;
+  margin-top: .36rem;
+  text-align: right;
+  text-wrap: pretty;
+}
+.airfield figcaption a { text-decoration-color: #78a19b; text-underline-offset: .2rem; }
+.airfield figcaption a:hover { text-decoration-color: var(--teal); }
+
+.intro-text {
+  display: grid;
+  grid-template-columns: .95fr 1.05fr;
+  gap: clamp(1.8rem, 3.6vw, 3.4rem);
+  margin-top: clamp(.9rem, 2.05vh, 1.35rem);
+  font-size: clamp(1rem, min(1.37vw, 2.25vh), 1.125rem);
+  line-height: 1.47;
+  color: var(--muted);
+}
+.intro-text p { margin: 0; text-align: justify; text-justify: inter-word; text-align-last: start; }
+.intro-text strong { color: #126457; font-weight: 650; }
+.actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: clamp(.88rem, 2.05vh, 1.35rem);
+}
+.actions .profile-links { margin: 0; gap: .65rem 1.2rem; }
+.actions .cta { line-height: 1.5; }
+.actions .case-study-note { margin: 0; font-size: .84rem; color: var(--muted); line-height: 1.45; text-wrap: pretty; }
+.gateway-list p {
+  text-align: justify;
+  text-justify: inter-word;
+  text-align-last: start;
+  text-wrap: pretty;
+}
+@media (min-width: 1080px) {
+  /* Size the columns by the length of the copy and share the remaining space evenly. */
+  .gateway-list {
+    font-size: clamp(1rem, 1.42vw, 1.125rem);
+    grid-template-columns: minmax(0, 23.35em) minmax(0, 18.25em) minmax(0, 16.65em);
+    column-gap: 1.5rem;
+    justify-content: space-between;
+  }
+  .gateway-list section { display: flex; flex-direction: column; align-items: flex-start; }
+  .gateway-list p { max-width: none; }
+  .gateway-list section > a, .gateway-list .quick-links { margin-top: auto; }
+}
+@media (max-width: 1079px) {
+  .gateway-list p { max-width: 29.4em; }
+}
+@media (min-width: 801px) and (max-width: 1079px) {
+  .gateway-list { grid-template-columns: 1fr; gap: 1.3rem; font-size: clamp(1rem, 1.98vw, 1.05rem); }
+  .gateway-list section {
+    display: grid;
+    grid-template-columns: minmax(15rem, 1fr) minmax(0, 29.4em);
+    gap: .6rem 1rem;
+    align-items: center;
+  }
+  .gateway-list section + section { border-top: 1px solid #bececa; padding-top: 1.3rem; }
+  .gateway-list h2 { align-self: end; }
+  .gateway-list p { grid-area: 1 / 2 / 3; margin: 0; max-width: none; }
+  .gateway-list .quick-links { column-gap: .55rem; }
+  .gateway-list section > a, .gateway-list .quick-links { justify-self: start; align-self: start; }
+}
+@media (max-width: 540px) {
+  .gateway-list p { font-size: 1rem; }
+}
+@media (max-width: 519px) {
+  .gateway-list p { max-width: 21.5em; font-size: clamp(.875rem, 4.17vw, 1.125rem); }
+}
+@media (max-width: 330px) {
+  .gateway-list p { letter-spacing: -.012em; }
+}
+@media (min-width: 881px) and (min-height: 850px) {
+  .panorama img { aspect-ratio: 2.3; object-position: center 68%; }
+  .intro-text { line-height: 1.52; }
+}
+@media (min-width: 881px) and (max-height: 712px) {
+  .airfield { width: min(90%, max(980px, 148vh)); }
+  .intro-text { gap: 2rem; margin-top: .7rem; line-height: 1.425; }
+  .actions { margin-top: .74rem; }
+}
+@media (min-width: 881px) and (max-width: 1120px) {
+  .actions .profile-links { gap: .6rem 1rem; }
+}
+@media (min-width: 881px) and (max-width: 1010px) {
+  .intro-text { grid-template-columns: .94fr 1.06fr; gap: 1.6rem; font-size: 1rem; }
+}
+@media (max-width: 880px) {
+  .panorama img { aspect-ratio: 2.22; object-position: center 67%; }
+  .identity h1 { font-size: 9.4cqw; }
+  .identity .eyebrow { font-size: clamp(.65rem, 1.5cqw, .8rem); }
+  .airfield figcaption { text-align: left; }
+  .intro-text { display: block; margin-top: 1.1rem; line-height: 1.5; font-size: clamp(1rem, 2.5vw, 1.125rem); }
+  .intro-text p + p { margin-top: .9rem; }
+  .actions { align-items: flex-start; flex-direction: column; gap: .75rem; }
+}
+@media (max-width: 660px) {
+  .mast nav { gap: clamp(.68rem, 4.2vw, 1.38rem); }
+  .mast nav a { font-size: clamp(.8rem, 3.65vw, .95rem); }
+  .panorama img { aspect-ratio: 1.7; object-position: center 62%; }
+  .panorama::after {
+    background: linear-gradient(103deg, rgba(5,27,29,.9), rgba(6,28,31,.7) 51%, transparent 78%);
+    mask-image: linear-gradient(black 29%, rgba(0,0,0,.87) 33%, transparent 64%);
+  }
+  .identity { top: 10%; left: 5%; }
+  .identity h1 { font-size: 11.2cqw; }
+  .identity .eyebrow { font-size: clamp(.55rem, 2.48cqw, .77rem); letter-spacing: .065em; margin-bottom: .28rem; line-height: 1.33; }
+  .airfield figcaption { margin-top: .52rem; }
+  .actions .profile-links { gap: .8rem 1rem; }
+  .actions .profile-links a:not(.cta) { font-size: .94rem; }
+}
+@media (max-width: 375px) {
+  .mast nav { gap: 3.4vw; }
+  .mast nav a { font-size: clamp(.76rem, 3.72vw, .84rem); }
+  .actions .profile-links { column-gap: .72rem; }
+  .actions .profile-links a { font-size: .85rem; }
+  .actions .cta { padding-inline: .8rem; }
+}
